@@ -7,3 +7,6 @@
 ***
 
 # Franja de reunión del equipo
+
+
+[Acuerdos](https://miro.com/welcomeonboard/YkhvdWNKSW4xZG5vb1ovdys3Mm03Vjc3MFpxWFV2MXZGYzdJT2doMWdIVmpDYllhYnFZdHVnQWd4aE11QW85OFBUK2V4SjNZVm14R1JKRXdBYVBJVnZBZmx2SFE5c1lFUmxEUUorUE1WZ2g0MUs0MjNhTG44ZjVzMXoxNkxKOWZhWWluRVAxeXRuUUgwWDl3Mk1qRGVRPT0hdjE=?share_link_id=17522167521)
