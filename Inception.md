@@ -6,4 +6,4 @@ Week 1
 | Identificador | Nombre                                      | Descripción                                                                                 | Sprint | Puntos de Historia |
 |--------------|--------------------------------|-------------------------------------------------------------------------------------|--------|-------------------|
 | [HU001](https://github.com/shernandezr2345/miso-vinilos-appsmoviles/wiki/HU001) |           |  |     |                |
-| [HU002](#hu002) | |  |       |                 |
+| [HU002](https://github.com/shernandezr2345/miso-vinilos-appsmoviles/wiki/HU002) | |  |       |                 |
