@@ -7,7 +7,7 @@ Week 1
 |--------------|--------------------------------|-------------------------------------------------------------------------------------|--------|-------------------|
 | [HU001](https://github.com/shernandezr2345/miso-vinilos-appsmoviles/wiki/HU001) |           |  |     |                |
 | [HU002](https://github.com/shernandezr2345/miso-vinilos-appsmoviles/wiki/HU002) | |  |       |                 |
-|  HU003 | |  |       |                 |
+|  [HU003](https://github.com/shernandezr2345/miso-vinilos-appsmoviles/wiki/HU003) | |  |       |                 |
 |  HU004 | |  |       |                 |
 |  HU005  | |  |       |                 |
 |  HU006  | |  |       |                 |
