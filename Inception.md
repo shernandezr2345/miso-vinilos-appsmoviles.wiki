@@ -6,11 +6,10 @@ Week 1
 | Identificador | Nombre                                      | Descripción                                                                                 | Sprint | Puntos de Historia | Responsable |
 |--------------|--------------------------------|-------------------------------------------------------------------------------------|--------|-------------------|-------------------|
 | [HU001](https://github.com/shernandezr2345/miso-vinilos-appsmoviles/wiki/HU001) | Consultar catálogo de álbumes |  Como usuario visitante quiero navegar el catálogo de los álbumes para escoger los que más me interesan |     |                | Steven Hernandez Rios|
-| [HU002](https://github.com/shernandezr2345/miso-vinilos-appsmoviles/wiki/HU002) | |  |       |                 ||
-|  [HU003](https://github.com/shernandezr2345/miso-vinilos-appsmoviles/wiki/HU003) | |  |       |                 ||
-|  [HU004](https://github.com/shernandezr2345/miso-vinilos-appsmoviles/wiki/HU004) | |  |       |                 ||
-|  [HU005](https://github.com/shernandezr2345/miso-vinilos-appsmoviles/wiki/HU005) | |  |       |                 ||
-|  [HU006](https://github.com/shernandezr2345/miso-vinilos-appsmoviles/wiki/HU006) | |  |       |                 ||
-|  [HU007](https://github.com/shernandezr2345/miso-vinilos-appsmoviles/wiki/HU007) | Crear un álbum | Como coleccionista quiero agregar un álbum al listado. |       |                 |Steven Hernandez Rios|
-|  [HU008](https://github.com/shernandezr2345/miso-vinilos-appsmoviles/wiki/HU008) | |  |       |                 ||
-
+| [HU002](https://github.com/shernandezr2345/miso-vinilos-appsmoviles/wiki/HU002) | Consultar la información detallada de un álbum| Como usuario visitante,quiero ver el detalle de un álbum,para ampliar la información sobre él |   |                 |Hector Lopez|
+|  [HU003](https://github.com/shernandezr2345/miso-vinilos-appsmoviles/wiki/HU003) |Consultar el listado de artistas |Como usuario visitante,quiero ver el listado de artistas,para escoger los que más me interesan.  |       |                 ||
+|  [HU004](https://github.com/shernandezr2345/miso-vinilos-appsmoviles/wiki/HU004) |	Consultar la información detallada de un artista | Como usuario visitante,quiero ver el detalle de un artista,para ampliar la información sobre él. |       |                 |Hector Lopez|
+|  [HU005](https://github.com/shernandezr2345/miso-vinilos-appsmoviles/wiki/HU005) | Consultar listado de coleccionistas| Como usuario visitante,quiero consultar el listado de coleccionistas,para seleccionar el que más me interese. |       |                 ||
+|  [HU006](https://github.com/shernandezr2345/miso-vinilos-appsmoviles/wiki/HU006) | Consultar la información detallada de coleccionista| Como usuario visitante,quiero ver el detalle de un coleccionista,para conocer sus gustos musicales. |       |                 ||
+|  [HU007](https://github.com/shernandezr2345/miso-vinilos-appsmoviles/wiki/HU007) | Crear un álbum| Como coleccionista quiero agregar un álbum al listado. |       |                 |Steven Hernandez Rios|
+|  [HU008](https://github.com/shernandezr2345/miso-vinilos-appsmoviles/wiki/HU008) | Asociar tracks con un álbum|  Como coleccionista,quiero agregar tracks a un álbum,para actualizar el catálogo.|       |                 ||
