@@ -1,5 +1,9 @@
 Week 1
 
+## Wireframe
+
+[Wireframe Vinilos en Draw.io](https://app.diagrams.net/#G1RCq-g9MMT9x28GGSjircgawfLfMRi_0u#%7B%22pageId%22%3A%22_mXR6z0-MtLwPrPsKt2J%22%7D)
+
 ## Backlog 
 
 
