@@ -16,7 +16,6 @@ Week 1
 |  [HU003](https://github.com/shernandezr2345/miso-vinilos-appsmoviles/wiki/HU003) |Consultar el listado de artistas |Como usuario visitante,quiero ver el listado de artistas,para escoger los que más me interesan.  |   1    |        2         | Eduard  Bernal|
 |  [HU004](https://github.com/shernandezr2345/miso-vinilos-appsmoviles/wiki/HU004) |	Consultar la información detallada de un artista | Como usuario visitante,quiero ver el detalle de un artista,para ampliar la información sobre él. |   2    |     2            |Hector Lopez|
 |  [HU005](https://github.com/shernandezr2345/miso-vinilos-appsmoviles/wiki/HU005) | Consultar listado de coleccionistas| Como usuario visitante,quiero consultar el listado de coleccionistas,para seleccionar el que más me interese. |   2    |  2   | Daniel Zapata |
-|  [HU006](https://github.com/shernandezr2345/miso-vinilos-appsmoviles/wiki/HU006) | Consultar la información detallada de coleccionista| Como usuario visitante,quiero ver el detalle de un coleccionista,para conocer sus gustos musicales. |   3    |       2          | Eduard  Bernal|
 |  [HU007](https://github.com/shernandezr2345/miso-vinilos-appsmoviles/wiki/HU007) | Crear un álbum| Como coleccionista quiero agregar un álbum al listado. |  3     |         3        |Steven Hernandez Rios|
 |  [HU011](https://github.com/shernandezr2345/miso-vinilos-appsmoviles/wiki/HU011) | Agregar álbum a coleccionista|  Como coleccionista quiero agregar un álbum para poder venderlo o intercambiarlo.|    3   |       3          |Daniel Zapata |
 
