@@ -19,5 +19,5 @@ Week 1
 |  [HU007](https://github.com/shernandezr2345/miso-vinilos-appsmoviles/wiki/HU007) | Crear un álbum| Como coleccionista quiero agregar un álbum al listado. |  3     |         3        |Steven Hernandez Rios|
 |  [HU011](https://github.com/shernandezr2345/miso-vinilos-appsmoviles/wiki/HU011) | Agregar álbum a coleccionista|  Como coleccionista quiero agregar un álbum para poder venderlo o intercambiarlo.|    3   |       3          |Daniel Zapata |
 
-Inception Bitacora (semana 1 y semana 2)
+Inception Bitacora (semana 1)
 https://youtu.be/B1dyE3sahkA
