@@ -23,5 +23,7 @@ Week 1
 |  [HU010](https://github.com/shernandezr2345/miso-vinilos-appsmoviles/wiki/HU010) | Agregar artistas favoritos|  Como coleccionista quiero agregar mis artistas favoritos para que los demás usuarios conozcan mis gustos musicales|    3   |       3          |Eduard Bernal |
 |  [HU011](https://github.com/shernandezr2345/miso-vinilos-appsmoviles/wiki/HU011) | Agregar álbum a coleccionista|  Como coleccionista quiero agregar un álbum para poder venderlo o intercambiarlo.|    3   |       3          |Daniel Zapata |
 
-Inception Bitacora (semana 1)
+Inception Bitacora Grabación (semana 1)
 https://youtu.be/B1dyE3sahkA
+Inception Bitacora Grabación (semana 2)
+https://drive.google.com/file/d/13SeMO5givle5KU5eIfsnQPoqITuMBboY/view?usp=sharing
