@@ -2,6 +2,9 @@ Week 1
 
 ## Wireframe
 
+![Screenshot 2025-04-06 at 9 32 24 PM](https://github.com/user-attachments/assets/632214a1-9b6e-459d-ba8b-722facff3a31)
+
+
 [Wireframe Vinilos en Draw.io](https://app.diagrams.net/#G1RCq-g9MMT9x28GGSjircgawfLfMRi_0u#%7B%22pageId%22%3A%22_mXR6z0-MtLwPrPsKt2J%22%7D)
 
 [Navegable Figma](https://www.figma.com/proto/6jFqzpBJtC9W3i6SP4U2He/App-vinilos?node-id=2-2980&t=vyF[…]nt-scaling=fixed&page-id=0%3A1&starting-point-node-id=2%3A2980)
