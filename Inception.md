@@ -25,5 +25,6 @@ Week 1
 
 Inception Bitacora Grabación (semana 1)
 https://youtu.be/B1dyE3sahkA
+
 Inception Bitacora Grabación (semana 2)
 https://drive.google.com/file/d/13SeMO5givle5KU5eIfsnQPoqITuMBboY/view?usp=sharing
