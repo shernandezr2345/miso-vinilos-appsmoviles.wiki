@@ -40,4 +40,6 @@ Retrospectiva iteración 1:
 
 
 ***
-# **Documento Estrategia de Pruebas**
+# **APK de la app**
+* Link de descarga:
+* Video de la app ejecutándose:
