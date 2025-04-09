@@ -39,5 +39,5 @@ Retrospectiva iteración 1:
 * Resultados de la Estrategia 
 
 
-**
+***
 # **Documento Estrategia de Pruebas**
