@@ -35,7 +35,7 @@ Retrospectiva iteración 1:
 ***
 # **Estrategia de Pruebas**
 
-* Documento de la Estrategias
+* Documento de la Estrategias:  [Link Documento](https://uniandes-my.sharepoint.com/:w:/g/personal/s_hernandezr2345_uniandes_edu_co/EfNrnA8R9LxKncPxW4S5D6kBr0MxncLw3Buu30DaiGge7g?e=nRmqaM)
 * Resultados de la Estrategia 
 
 
