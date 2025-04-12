@@ -27,6 +27,10 @@ Retrospectiva iteración 1:
 
 # **Diseño Arquitectónico del Sistema**
 ### Diagramas: 
+* Diagramas de contexto
+
+
+
 * Diagramas de clases
 * Diagramas de paquetes 
 * Diagramas de componentes
