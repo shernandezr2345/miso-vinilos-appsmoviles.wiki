@@ -40,6 +40,8 @@ Link Grabación: [Link Reunión](https://drive.google.com/file/d/1-A_q8xfFmHpRYy
 
 * Diagramas de paquetes 
 * Diagramas de componentes
+<img width="638" alt="image" src="https://github.com/user-attachments/assets/1af071d8-f3ef-444f-b592-283aa1ea478c" />
+
 
 
 ***
