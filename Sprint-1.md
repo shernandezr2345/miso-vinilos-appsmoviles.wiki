@@ -29,7 +29,7 @@ Retrospectiva iteración 1:
 ### Diagramas: 
 * Diagramas de contexto
 
-
+![Diagrama App Vinilos Contexto](https://github.com/user-attachments/assets/55417d52-3e45-451c-a083-81320934bbf7)
 
 * Diagramas de clases
 * Diagramas de paquetes 
