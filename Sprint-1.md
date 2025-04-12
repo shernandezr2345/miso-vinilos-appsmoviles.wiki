@@ -32,6 +32,10 @@ Retrospectiva iteración 1:
 ![Diagrama App Vinilos Contexto](https://github.com/user-attachments/assets/55417d52-3e45-451c-a083-81320934bbf7)
 
 * Diagramas de clases
+
+![Diagrama App Vinilos  Clases](https://github.com/user-attachments/assets/0662fbf2-b276-431f-bf61-7aeed3167a05)
+
+
 * Diagramas de paquetes 
 * Diagramas de componentes
 
