@@ -49,9 +49,11 @@ Link Grabación: [Link Reunión](https://drive.google.com/file/d/1-A_q8xfFmHpRYy
 
 * Documento de la Estrategias:  [Link Documento](https://uniandes-my.sharepoint.com/:w:/g/personal/s_hernandezr2345_uniandes_edu_co/EfNrnA8R9LxKncPxW4S5D6kBr0MxncLw3Buu30DaiGge7g?e=nRmqaM)
 * Resultados de la Estrategia 
-## Manuales
-[Documento consolidado pruebas manuales](https://uniandes-my.sharepoint.com/:x:/g/personal/s_hernandezr2345_uniandes_edu_co/EU-vXz8qBCtAiK-Lbsu5zQwBIEB4J9zkZT12y0KYlcLF3w?e=lkXYBu)
-## E2E
+
+> > Manuales
+> > > [Documento consolidado pruebas manuales](https://uniandes-my.sharepoint.com/:x:/g/personal/s_hernandezr2345_uniandes_edu_co/EU-vXz8qBCtAiK-Lbsu5zQwBIEB4J9zkZT12y0KYlcLF3w?e=lkXYBu)
+
+> > E2E
 
 
 ***
