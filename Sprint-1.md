@@ -38,8 +38,8 @@ Link Grabación: [Link Reunión](https://drive.google.com/file/d/1-A_q8xfFmHpRYy
 ![Diagrama App Vinilos  Clases](https://github.com/user-attachments/assets/0662fbf2-b276-431f-bf61-7aeed3167a05)
 
 * Diagramas de paquetes 
-![paquetes](https://github.com/user-attachments/assets/c541540b-d3a5-456a-b3bf-c98ed6ef11a0)
 
+![Diagrama App Vinilos  Paquetes](https://github.com/user-attachments/assets/c541540b-d3a5-456a-b3bf-c98ed6ef11a0)
 
 * Diagramas de componentes
 <img width="638" alt="image" src="https://github.com/user-attachments/assets/1af071d8-f3ef-444f-b592-283aa1ea478c" />
