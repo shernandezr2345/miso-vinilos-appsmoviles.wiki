@@ -55,6 +55,11 @@ Link Grabación: [Link Reunión](https://drive.google.com/file/d/1-A_q8xfFmHpRYy
 > > Manuales
 > > > [Documento consolidado pruebas manuales](https://uniandes-my.sharepoint.com/:x:/g/personal/s_hernandezr2345_uniandes_edu_co/EU-vXz8qBCtAiK-Lbsu5zQwBIEB4J9zkZT12y0KYlcLF3w?e=lkXYBu)
 
+Bugs encontrados en las pruebas manuales y documentados como Issue:
+
+![image](https://github.com/user-attachments/assets/f8a3b72b-c17c-41a3-8e7a-cd62a22d2b02)
+ 
+
 > > E2E
 
 
