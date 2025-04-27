@@ -49,7 +49,9 @@ Link Grabación: [Link Reunión](https://drive.google.com/file/d/1-A_q8xfFmHpRYy
 ***
 # **Estrategia de Pruebas**
 
-* Documento de la Estrategias:  [Link Documento](https://uniandes-my.sharepoint.com/:w:/g/personal/s_hernandezr2345_uniandes_edu_co/EfNrnA8R9LxKncPxW4S5D6kBr0MxncLw3Buu30DaiGge7g?e=nRmqaM)
+* Documento de la Estrategias:  
+
+> > > [Link Documento](https://uniandes-my.sharepoint.com/:w:/g/personal/s_hernandezr2345_uniandes_edu_co/EfNrnA8R9LxKncPxW4S5D6kBr0MxncLw3Buu30DaiGge7g?e=nRmqaM)
 * Resultados de la Estrategia 
 
 > > Manuales
