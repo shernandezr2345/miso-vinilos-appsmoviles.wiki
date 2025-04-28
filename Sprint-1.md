@@ -64,6 +64,12 @@ Link Grabación: [Link Reunión](https://drive.google.com/file/d/1-A_q8xfFmHpRYy
  
 
 > > E2E
+> > > AlbumListFragmentTest: 
+Define pruebas para validar la vista de lista de álbumes. Utilizando Espresso, las pruebas simulan la selección del rol de visitante y la navegación a la sección de álbumes. Se verifican tres aspectos: que la barra de progreso desaparezca y la lista se muestre (testAlbumListFragment_UIElements), que haya al menos un álbum en la lista (testAlbumListFragment_AlbumList), y que al hacer clic en un álbum se navegue al detalle (testAlbumListFragment_ItemClick). 
+
+> > > AlbumDetailFragmentTest : 
+El archivo AlbumDetailFragmentTest contiene pruebas para validar la vista de detalle de un álbum. Utilizando Espresso, las pruebas simulan la navegación como visitante hasta seleccionar un álbum. Se evalúan varios aspectos: que el indicador de carga desaparezca y el contenido se muestre (testAlbumDetailFragment_LoadingState), que los datos básicos del álbum estén visibles (testAlbumDetailFragment_BasicInfo), y que las listas de pistas (testAlbumDetailFragment_TracksList) se desplieguen correctamente.
+
 > > > ArtistListFragmentTest: 
 
 ***
