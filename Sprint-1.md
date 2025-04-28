@@ -71,6 +71,8 @@ Define pruebas para validar la vista de lista de álbumes. Utilizando Espresso, 
 El archivo AlbumDetailFragmentTest contiene pruebas para validar la vista de detalle de un álbum. Utilizando Espresso, las pruebas simulan la navegación como visitante hasta seleccionar un álbum. Se evalúan varios aspectos: que el indicador de carga desaparezca y el contenido se muestre (testAlbumDetailFragment_LoadingState), que los datos básicos del álbum estén visibles (testAlbumDetailFragment_BasicInfo), y que las listas de pistas (testAlbumDetailFragment_TracksList) se desplieguen correctamente.
 
 > > > ArtistListFragmentTest: 
+El archivo ArtistListFragmentTest contiene pruebas para validar la vista de lista de artistas en la aplicación. Usando Espresso, las pruebas simulan la navegación como visitante hacia la sección de artistas. Se verifica que, la barra de progreso desaparezca y se muestre la lista (testArtistListFragment_UIElements), que haya al menos un artista en el listado (testArtistListFragment_AlbumList), y que al seleccionar un artista se navegue correctamente a su pantalla de detalle (testArtistListFragment_ItemClick).
+
 
 ***
 # **APK de la app**
