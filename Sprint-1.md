@@ -51,7 +51,8 @@ Link Grabación: [Link Reunión](https://drive.google.com/file/d/1-A_q8xfFmHpRYy
 
 * Documento de la Estrategias:  
 
-> > > [Link Documento](https://uniandes-my.sharepoint.com/:w:/g/personal/s_hernandezr2345_uniandes_edu_co/EfNrnA8R9LxKncPxW4S5D6kBr0MxncLw3Buu30DaiGge7g?e=nRmqaM)
+> > > [Link Documento](https://github.com/user-attachments/files/19933206/1.Estrategia-app-vinilos.pdf)
+
 * Resultados de la Estrategia 
 
 > > Manuales
