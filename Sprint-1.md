@@ -69,3 +69,7 @@ Link Grabación: [Link Reunión](https://drive.google.com/file/d/1-A_q8xfFmHpRYy
 # **APK de la app**
 * Link de descarga:
 * Video de la app ejecutándose:
+
+https://github.com/user-attachments/assets/d6eab99c-8993-4450-b1d6-e5c02acfed4f
+
+
