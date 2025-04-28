@@ -64,7 +64,7 @@ Link Grabación: [Link Reunión](https://drive.google.com/file/d/1-A_q8xfFmHpRYy
  
 
 > > E2E
-
+> > > ArtistListFragmentTest: 
 
 ***
 # **APK de la app**
