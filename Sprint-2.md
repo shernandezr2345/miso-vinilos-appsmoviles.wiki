@@ -70,6 +70,10 @@ Link Grabación:
 ***
 
 
+# **Buen manejo de recursos**
+
+***
+
 # **Perfilamiento**
 
 ***
