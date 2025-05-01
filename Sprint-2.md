@@ -28,4 +28,56 @@ Link Grabación:
 
 
 # **Burndown chart del sprint 1**
+
+### Grafica: 
+
+### Análisis: 
+
 ***
+
+
+# **Diseño Arquitectónico del Sistema**
+### Diagramas: 
+* Diagramas de contexto
+
+* Diagramas de clases
+
+* Diagramas de paquetes 
+
+* Diagramas de componentes
+
+***
+
+
+
+
+***
+# **Estrategia de Pruebas**
+
+* Documento de la Estrategias:  
+
+> > >
+
+* Resultados de la Estrategia 
+
+> > Manuales
+
+> > > Bugs encontrados en las pruebas manuales y documentados como Issue:
+
+> > E2E
+
+***
+
+
+# **Perfilamiento**
+
+***
+
+# **APK de la app**
+* Link de descarga:
+
+* Video de la app ejecutándose:
+
+
+
+
