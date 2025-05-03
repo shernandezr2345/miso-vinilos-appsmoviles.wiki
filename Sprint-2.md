@@ -41,8 +41,10 @@ Link Grabación:   [Link Grabación](https://drive.google.com/file/d/1IjHBa0uH8k
 # **Diseño Arquitectónico del Sistema**
 ### Diagramas: 
 * Diagramas de contexto
+![image](https://github.com/user-attachments/assets/025a9ff6-a2e5-4144-a7aa-83b5698002f3)
 
 * Diagramas de clases
+![image](https://github.com/user-attachments/assets/4e2376c7-72c1-4f16-8aca-1827e795242d)
 
 * Diagramas de paquetes 
 
