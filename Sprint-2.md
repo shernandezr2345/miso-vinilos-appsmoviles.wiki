@@ -2,15 +2,16 @@
 
 Retrospectiva iteración 1:
 
-Link Miro: 
+Link Miro:  [Retrospectiva Sprint 2.pdf](https://github.com/user-attachments/files/20024086/Retrospectiva.Sprint.2.pdf)
 
-Link Grabación: 
+
+Link Grabación:  
 
 ***
 
 # **Evidencia Reuniones**
 
-### Semana 5: 
+### Semana 5:   [Link Grabación](https://drive.google.com/file/d/13pEwkIVrXL6tscpeIlehuI-AvVAHyVUo/view?usp=sharing)
 
 ### Semana 6: 
 
