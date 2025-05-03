@@ -5,7 +5,7 @@ Retrospectiva iteración 1:
 Link Miro:  [Retrospectiva Sprint 2.pdf](https://github.com/user-attachments/files/20024086/Retrospectiva.Sprint.2.pdf)
 
 
-Link Grabación:  
+Link Grabación:   [Link Grabación](https://drive.google.com/file/d/1IjHBa0uH8kZU-PZotOTfi3UUobSKN3_A/view?usp=sharing)
 
 ***
 
