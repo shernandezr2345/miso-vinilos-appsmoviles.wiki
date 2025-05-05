@@ -70,8 +70,6 @@ Se ajusta el documento de estrategia de pruebas y se plantea:
 | Funcionales  | Integración | Pruebas E2E      | Ejecutar pruebas automatizadas (E2E) en la interfaz gráfica para validar flujos completos sobre la app móvil en dispositivos Android (API 21, 22 y 34). En la semana 5 se realiza una ejecución inicial, con ajustes de scripts, y en la semana 6 se ejecutan de forma masiva. |
 | Funcionales  | Sistema     | Pruebas manuales | Realizar pruebas manuales de regresión y exploración guiadas por el inventario de pruebas. Estas se inician en la PM8 del sprint, continúan en la semana 5 y se refuerzan con pruebas de regresión en la semana 6 para asegurar la estabilidad. |
 
----
-
 > > > [1. Estrategia-app-vinilos-Sprint-2.pdf](https://github.com/user-attachments/files/20031280/1.Estrategia-app-vinilos-Sprint-2.pdf)
 
 
