@@ -33,6 +33,8 @@ Link Grabación:   [Link Grabación](https://drive.google.com/file/d/1IjHBa0uH8k
 
 ### Grafica: 
 
+![image](https://github.com/user-attachments/assets/62082fda-fe65-42b3-bee0-5443916545ed)
+
 ### Análisis: 
 
 ***
