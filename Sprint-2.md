@@ -77,6 +77,8 @@ Se ajusta el documento de estrategia de pruebas y se plantea:
 
 > > Manuales
 
+[Inventario de pruebas manuales](https://uniandes-my.sharepoint.com/:x:/g/personal/s_hernandezr2345_uniandes_edu_co/EU-vXz8qBCtAiK-Lbsu5zQwBIEB4J9zkZT12y0KYlcLF3w?e=JdEaga)
+
 > > > Bugs encontrados en las pruebas manuales y documentados como Issue:
 
 > > E2E
