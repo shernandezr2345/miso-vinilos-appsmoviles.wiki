@@ -72,6 +72,9 @@ Mejorar estimación y seguimiento diario.
 
 * Diagramas de componentes
 
+![image](https://github.com/user-attachments/assets/1aac08c2-07fa-4f4b-953b-922974e7d905)
+
+
 ***
 
 
