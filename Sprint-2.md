@@ -69,6 +69,7 @@ Mejorar estimación y seguimiento diario.
 ![image](https://github.com/user-attachments/assets/4e2376c7-72c1-4f16-8aca-1827e795242d)
 
 * Diagramas de paquetes 
+
 ![image](https://github.com/user-attachments/assets/e7b7e6ad-2e06-42bd-b7ba-6884983586ed)
 
 * Diagramas de componentes
