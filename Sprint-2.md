@@ -72,7 +72,8 @@ Mejorar estimación y seguimiento diario.
 
 * Diagramas de componentes
 
-![image](https://github.com/user-attachments/assets/1aac08c2-07fa-4f4b-953b-922974e7d905)
+![Diagrama App Vinilos-Página-3](https://github.com/user-attachments/assets/cd961978-6461-4b6e-bcfc-eb8951dd498c)
+
 
 
 ***
