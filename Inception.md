@@ -2,7 +2,7 @@ Week 1
 
 ## Wireframe
 
-![Screenshot 2025-04-06 at 9 32 24 PM](https://github.com/user-attachments/assets/632214a1-9b6e-459d-ba8b-722facff3a31)
+<img width="720" alt="Screenshot 2025-05-06 at 7 34 58 PM" src="https://github.com/user-attachments/assets/798f82d9-b5fd-47e5-bc8a-3558b74e0d9f" />
 
 
 [Wireframe Vinilos en Draw.io](https://app.diagrams.net/#G1RCq-g9MMT9x28GGSjircgawfLfMRi_0u#%7B%22pageId%22%3A%22_mXR6z0-MtLwPrPsKt2J%22%7D)
