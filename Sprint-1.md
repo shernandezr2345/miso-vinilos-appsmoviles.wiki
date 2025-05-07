@@ -82,6 +82,4 @@ El archivo ArtistListFragmentTest contiene pruebas para validar la vista de list
 * Video de la app ejecutándose:
 > https://github.com/user-attachments/assets/d6eab99c-8993-4450-b1d6-e5c02acfed4f
 
-* Burndown Chart:
-![image](https://github.com/user-attachments/assets/62082fda-fe65-42b3-bee0-5443916545ed)
 
