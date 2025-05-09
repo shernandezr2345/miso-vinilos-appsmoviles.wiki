@@ -114,7 +114,12 @@ Se ajusta el documento de estrategia de pruebas y se plantea:
 ***
 
 
-# **Buen manejo de recursos**
+# **Buenas practicas para evitar los ANRs**
+
+ Implementamos las corrutinas para evitar bloqueos en el hilo principal en su mayoría con un alcance _**viewModelScope **_y para construir al corrutina el constructor _**launch**_: 
+
+![image](https://github.com/user-attachments/assets/b229a316-d01d-4655-a787-949fbe6d1f3b)
+
 
 ***
 
