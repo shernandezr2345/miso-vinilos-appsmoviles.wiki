@@ -131,7 +131,7 @@ En los repositorios estamos utilizando funciones suspend:
 
 Se identifico y realizo micro optimizaciones del código como por ejemplo:
 
-``En el método: **fetchAlbumsForCollectors** pasamos de enfoque secuencial, es decir, hay 10 coleccionistas, se hacia 10 llamadas una después de otra, esperando a que cada una termine. 
+> En el método: **fetchAlbumsForCollectors** pasamos de enfoque secuencial, es decir, hay 10 coleccionistas, se hacia 10 llamadas una después de otra, esperando a que cada una termine. 
 
 ![image](https://github.com/user-attachments/assets/1932f03f-9b5d-4b5f-b901-5518fcb45147)
 
