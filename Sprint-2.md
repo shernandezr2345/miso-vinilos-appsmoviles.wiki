@@ -127,6 +127,19 @@ En los repositorios estamos utilizando funciones suspend:
 
 ***
 
+# **Microoptimizaciones**
+
+Se identifico y realizo micro optimizaciones del código como por ejemplo:
+
+``En el método: **fetchAlbumsForCollectors** pasamos de enfoque secuencial, es decir, hay 10 coleccionistas, se hacia 10 llamadas una después de otra, esperando a que cada una termine. Ahora lanza cada llamada a la API en paralelo, sin bloquear:
+
+![image](https://github.com/user-attachments/assets/1932f03f-9b5d-4b5f-b901-5518fcb45147) ![image](https://github.com/user-attachments/assets/2d950a13-fb9c-493c-8401-7565ecae3693)
+
+
+
+***
+
+
 # **Perfilamiento**
 
 ***
