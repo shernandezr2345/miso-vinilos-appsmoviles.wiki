@@ -265,9 +265,9 @@ Se realizó un análisis de rendimiento utilizando **Android Studio Profiler** p
   - No se identificaron problemas evidentes de rendimiento ni de gestión de memoria durante la sesión de prueba.
 
 #### Capturas de pantalla
+![cpu_profiler](https://github.com/user-attachments/assets/db038e05-6576-4ed3-b79e-3e18f5648427)
+![ram_profiler](https://github.com/user-attachments/assets/67445e8f-bfd2-4df9-a1e8-bcf87c305ee6)
 
- ![Evidencia de uso de CPU](docs/screenshots/cpu_profiler.png)
-![Evidencia de uso de memoria](docs/screenshots/ram_profiler.png)
 
 ### Buenas prácticas para evitar ANRs (Application Not Responding)
 
