@@ -120,6 +120,10 @@ Se ajusta el documento de estrategia de pruebas y se plantea:
 
 ![image](https://github.com/user-attachments/assets/b229a316-d01d-4655-a787-949fbe6d1f3b)
 
+En los repositorios estamos utilizando funciones suspend:
+
+![image](https://github.com/user-attachments/assets/3f4453e0-720f-43ea-9f18-ecc5e5d414fc)
+
 
 ***
 
