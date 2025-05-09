@@ -139,7 +139,13 @@ Ahora lanza cada llamada a la API en paralelo, sin bloquear:
 
 ![image](https://github.com/user-attachments/assets/2d950a13-fb9c-493c-8401-7565ecae3693)
 
+> Evitar objetos innecesarios, no era necesario guardar el resultado en una variable antes de asignarlo
 
+![image](https://github.com/user-attachments/assets/4172ab8f-f88f-476e-adb6-6fb895efbb5d)
+
+Ahora: 
+
+![image](https://github.com/user-attachments/assets/ba0c2e6c-5c62-41e1-8578-faab4dd884dc)
 
 ***
 
