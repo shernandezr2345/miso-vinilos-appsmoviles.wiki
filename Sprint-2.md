@@ -153,6 +153,10 @@ Ahora lanza cada llamada a la API en paralelo, sin bloquear:
 
 * Video de la app ejecutándose:
 
+https://github.com/user-attachments/assets/a1efd705-6b74-454c-9aa7-771ad62cf730
+
+
+
 
 
 
