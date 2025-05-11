@@ -13,7 +13,8 @@ Link Grabación:   [Link Grabación](https://drive.google.com/file/d/1IjHBa0uH8k
 
 ### Semana 5:   [Link Grabación](https://drive.google.com/file/d/13pEwkIVrXL6tscpeIlehuI-AvVAHyVUo/view?usp=sharing)
 
-### Semana 6: 
+### Semana 6: [Acta_Planificacion_Semana_6_Actualizada.pdf](https://github.com/user-attachments/files/20147015/Acta_Planificacion_Semana_6_Actualizada.pdf)
+
 
 ***
 
