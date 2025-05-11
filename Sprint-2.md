@@ -186,7 +186,9 @@ Se realizó un análisis de rendimiento utilizando **Android Studio Profiler** p
 ***
 
 # **APK de la app**
-* Link de descarga:
+* Link de descarga:  
+[app.zip](https://github.com/user-attachments/files/20147051/app.zip)
+
 
 * Video de la app ejecutándose:
 
