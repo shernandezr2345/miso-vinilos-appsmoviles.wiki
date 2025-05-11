@@ -115,6 +115,10 @@ Se ajusta el documento de estrategia de pruebas y se plantea:
 
 > > E2E
 
+Las pruebas automatizadas E2E de la clase AlbumListFragmentTest se ejecutaron con éxito, completando 9 de 9 pruebas en un tiempo total de 3 minutos y 9 segundos. Todas las pruebas individuales pasaron correctamente en los tres dispositivos emulados: Pixel_5_API_36, Pixel_API_25, y Pixel_2_API_27, lo que indica una correcta compatibilidad y estabilidad de la funcionalidad probada en diferentes configuraciones.
+
+![image](https://github.com/user-attachments/assets/33aa5c55-0243-441c-9033-2cd978eeeadf)
+
 ***
 
 
