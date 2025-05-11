@@ -155,6 +155,29 @@ Ahora:
 
 # **Perfilamiento**
 
+
+Se realizó un análisis de rendimiento utilizando **Android Studio Profiler** para evaluar el uso de CPU y memoria de la aplicación durante una sesión típica de uso. Los resultados obtenidos son los siguientes:
+
+#### Resultados
+
+- **CPU:**
+  - El uso del procesador se mantuvo estable y en niveles bajos (por debajo del 50% la mayor parte del tiempo).
+  - La cantidad de hilos activos fue razonable (entre 40 y 52), lo cual es normal para una aplicación Android moderna.
+  - No se observaron picos ni caídas bruscas que indiquen problemas de rendimiento o bloqueos.
+
+- **Memoria:**
+  - El consumo de memoria aumentó de manera gradual, como es esperado cuando la aplicación carga datos y elementos de la interfaz.
+  - No se detectaron picos ni caídas repentinas en el uso de memoria, lo que sugiere que no hay fugas de memoria ni asignaciones excesivas.
+  - El uso total de memoria se mantuvo muy por debajo de los 128 MB, lo cual es excelente para una aplicación Android.
+
+- **Conclusión:**
+  - Los resultados muestran que la aplicación tiene un buen desempeño en cuanto a uso de CPU y memoria.
+  - No se identificaron problemas evidentes de rendimiento ni de gestión de memoria durante la sesión de prueba.
+
+#### Capturas de pantalla
+![cpu_profiler](https://github.com/user-attachments/assets/db038e05-6576-4ed3-b79e-3e18f5648427)
+![ram_profiler](https://github.com/user-attachments/assets/67445e8f-bfd2-4df9-a1e8-bcf87c305ee6)
+
 ***
 
 # **APK de la app**
@@ -246,30 +269,6 @@ A continuación se detallan las microoptimizaciones aplicadas en la aplicación 
 ### Evidencia de Perfilamiento de Memoria y CPU
 
 A continuación se presentan capturas de pantalla del profiler de Android Studio durante la ejecución de la aplicación:
-
-#### Perfilamiento de Memoria y CPU
-
-Se realizó un análisis de rendimiento utilizando **Android Studio Profiler** para evaluar el uso de CPU y memoria de la aplicación durante una sesión típica de uso. Los resultados obtenidos son los siguientes:
-
-#### Resultados
-
-- **CPU:**
-  - El uso del procesador se mantuvo estable y en niveles bajos (por debajo del 50% la mayor parte del tiempo).
-  - La cantidad de hilos activos fue razonable (entre 40 y 52), lo cual es normal para una aplicación Android moderna.
-  - No se observaron picos ni caídas bruscas que indiquen problemas de rendimiento o bloqueos.
-
-- **Memoria:**
-  - El consumo de memoria aumentó de manera gradual, como es esperado cuando la aplicación carga datos y elementos de la interfaz.
-  - No se detectaron picos ni caídas repentinas en el uso de memoria, lo que sugiere que no hay fugas de memoria ni asignaciones excesivas.
-  - El uso total de memoria se mantuvo muy por debajo de los 128 MB, lo cual es excelente para una aplicación Android.
-
-- **Conclusión:**
-  - Los resultados muestran que la aplicación tiene un buen desempeño en cuanto a uso de CPU y memoria.
-  - No se identificaron problemas evidentes de rendimiento ni de gestión de memoria durante la sesión de prueba.
-
-#### Capturas de pantalla
-![cpu_profiler](https://github.com/user-attachments/assets/db038e05-6576-4ed3-b79e-3e18f5648427)
-![ram_profiler](https://github.com/user-attachments/assets/67445e8f-bfd2-4df9-a1e8-bcf87c305ee6)
 
 
 ### Buenas prácticas para evitar ANRs (Application Not Responding)
