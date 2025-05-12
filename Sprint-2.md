@@ -110,7 +110,7 @@ Se ajusta el documento de estrategia de pruebas y se plantea:
 
 > > > Bugs encontrados en las pruebas manuales y documentados como Issue:
 
-![image](https://github.com/user-attachments/assets/8498200e-a6ab-4d01-aa34-bb9648c330b1)
+![image](https://github.com/user-attachments/assets/09ce968f-0e04-439e-a241-0a6468e41868)
 
 
 > > E2E
