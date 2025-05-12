@@ -143,6 +143,8 @@ Al ejecutar la inspección de código se detectan los siguientes errores
 
 A continuación, se realiza la corrección de los errores encontrados en la inspección de código
 
+<img width="1665" alt="image" src="https://github.com/user-attachments/assets/6efdb213-8319-484e-a4d1-d52e6e512ba8" />
+
 Se identifico y realizo micro optimizaciones del código como por ejemplo:
 
 > En el método: **fetchAlbumsForCollectors** pasamos de enfoque secuencial, es decir, hay 10 coleccionistas, se hacia 10 llamadas una después de otra, esperando a que cada una termine. 
