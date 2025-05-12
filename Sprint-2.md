@@ -119,6 +119,11 @@ Las pruebas automatizadas E2E de la clase AlbumListFragmentTest se ejecutaron co
 
 ![image](https://github.com/user-attachments/assets/33aa5c55-0243-441c-9033-2cd978eeeadf)
 
+Para la clase ArtistListFragmentTest, validando la correcta visualización de los elementos de interfaz, la interacción con los ítems de la lista de artistas y la visualización de la lista de álbumes asociada. Todas las pruebas se ejecutaron exitosamente en tres dispositivos emulados (Pixel, Pixel 5 y Pixel 2 con API 27), garantizando compatibilidad y funcionamiento adecuado en diferentes configuraciones.
+
+![image](https://github.com/user-attachments/assets/544ef2d7-523e-4065-9c98-d8d8bc29d85e)
+
+
 ***
 
 
