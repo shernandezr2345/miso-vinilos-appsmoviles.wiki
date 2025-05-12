@@ -132,6 +132,11 @@ Para la clase CollectorsFragmentTest, validando correctamente la visualización 
 
 ![image](https://github.com/user-attachments/assets/7a790fbf-fb66-4f14-bc7b-741b7f860334)
 
+Para la clase AlbumDetailFragmentTest, donde solo 7 de 12 pruebas fueron exitosas. Las pruebas que fallaron están relacionadas con la visualización de la lista de pistas (testAlbumDetailFragment_TracksList) y la lista de intérpretes (testAlbumDetailFragment_PerformersList), presentando fallos en la mayoría de los dispositivos emulados (Pixel, Pixel 5 y Pixel 2 con API 27). Esto indica posibles problemas en la carga o visualización de estos elementos en el fragmento, afectando la experiencia del usuario en diferentes dispositivos. Se generaron issur para documentar el error y solucionar. 
+
+![image](https://github.com/user-attachments/assets/565f2f42-cb6d-4f68-97c8-94200d96e369)
+
+
 
 ***
 
