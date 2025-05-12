@@ -124,6 +124,11 @@ Para la clase ArtistListFragmentTest, validando la correcta visualización de lo
 ![image](https://github.com/user-attachments/assets/544ef2d7-523e-4065-9c98-d8d8bc29d85e)
 
 
+para la clase ArtistDetailFragmentTest, verificando la visualización de la información básica del artista, la lista de premios y presentaciones, el estado de carga y la lista de álbumes relacionados. Todas las pruebas se completaron exitosamente en los dispositivos emulados Pixel, Pixel 5 y Pixel 2 con API 27, garantizando la correcta funcionalidad y compatibilidad del fragmento en diferentes entornos.
+
+![image](https://github.com/user-attachments/assets/bcb2629e-7713-4dd5-8356-2a7e9d2ea08f)
+
+
 ***
 
 
