@@ -52,3 +52,194 @@ Link Grabación:
 # **Estrategia de Pruebas**
 
 * Documento de la Estrategias:  
+
+
+***
+## 🦾 Buenas Prácticas de Accesibilidad
+
+Este proyecto sigue las mejores prácticas de accesibilidad de Android para asegurar que la app sea usable por todas las personas, incluidas aquellas que utilizan tecnologías de asistencia como lectores de pantalla.
+
+### Accesibilidad para Todos los Contextos y Usuarios
+
+Sabemos que las aplicaciones deben ser accesibles no solo para personas con discapacidades, sino también para cualquier usuario que pueda enfrentar situaciones contextuales que dificulten la interacción. Por eso, nuestra app considera:
+
+- **Visión reducida y daltonismo:**
+  - Usamos contrastes adecuados y evitamos depender únicamente del color para transmitir información.
+  - Todos los elementos visuales importantes tienen descripciones de contenido (`contentDescription`) para lectores de pantalla.
+  - Los textos y botones tienen tamaños adecuados y son fácilmente legibles.
+
+- **Problemas de audición:**
+  - No dependemos exclusivamente de sonidos o alertas auditivas para transmitir información importante.
+  - Toda la información relevante se presenta visualmente en pantalla.
+
+- **Trastornos de motricidad:**
+  - Los elementos interactivos son lo suficientemente grandes y están bien espaciados para facilitar su selección.
+  - Se puede navegar por la app usando solo una mano y los controles son accesibles mediante teclado o tecnologías de asistencia.
+
+- **Discapacidades cognitivas:**
+  - La interfaz es simple, clara y consistente, evitando sobrecargar al usuario con información innecesaria.
+  - Los textos son directos y las acciones están claramente indicadas.
+
+- **Situaciones contextuales (sin discapacidad):**
+  - La app sigue siendo usable en condiciones de poca luz, ruido ambiental o cuando el usuario solo puede usar una mano.
+  - Los controles y botones son accesibles y visibles en todo momento.
+
+### Ejemplos Concretos
+
+- **Botones grandes y bien espaciados:**
+  ```xml
+  <Button
+      android:layout_width="match_parent"
+      android:layout_height="48dp"
+      android:text="Guardar"
+      android:minHeight="48dp" />
+  ```
+- **No dependencia exclusiva del color:**
+  - Los estados (como éxito o error) se indican con iconos y mensajes, no solo con colores.
+- **Descripciones de contenido para imágenes:**
+  ```xml
+  <ImageView
+      android:src="@drawable/album_cover"
+      android:contentDescription="Portada del álbum" />
+  ```
+- **Textos claros y directos:**
+  - Usamos frases como "Agregar álbum" en vez de términos ambiguos.
+- **Pruebas automatizadas de accesibilidad:**
+  - Verificamos que los elementos clave sean accesibles y tengan descripciones adecuadas.
+
+De esta manera, garantizamos que nuestra aplicación sea inclusiva y funcional para todas las personas, sin importar sus capacidades o el contexto en el que la utilicen.
+
+### Prácticas Clave Implementadas
+
+- **Descripciones de contenido para elementos no textuales:**
+  - Todas las vistas `ImageView` e `ImageButton` que transmiten información o son interactivas tienen un atributo `android:contentDescription` significativo.
+  - Las imágenes decorativas usan `android:contentDescription="@null"` y `android:importantForAccessibility="no"` para evitar anuncios innecesarios.
+
+- **Etiquetas accesibles para campos de entrada:**
+  - Para barras de búsqueda y campos simples, usamos solo el atributo `android:hint`. Esto asegura que el campo esté correctamente etiquetado para las herramientas de accesibilidad.
+  - Para formularios (por ejemplo, en pantallas de agregar/editar), usamos un `TextView` con `android:labelFor` que referencia el campo de entrada, y no se define un `hint` en el campo. Así evitamos conflictos y garantizamos que el lector de pantalla lea la etiqueta.
+
+- **Navegación y foco consistentes:**
+  - Todos los elementos interactivos son enfocables y accesibles mediante teclado y lectores de pantalla.
+
+- **Pruebas de accesibilidad:**
+  - Pruebas automatizadas con Espresso verifican la presencia de descripciones de contenido, hints y la posibilidad de enfocar los elementos clave de la UI.
+
+### Ejemplos
+
+#### 1. Barra de búsqueda (solo hint)
+```xml
+<EditText
+    android:id="@+id/searchEditText"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:hint="Busca Álbumes"
+    ... />
+```
+
+#### 2. Campo de formulario (usando labelFor)
+```xml
+<TextView
+    android:id="@+id/nameLabel"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:text="Nombre del Álbum"
+    android:labelFor="@id/nameEditText" />
+
+<com.google.android.material.textfield.TextInputEditText
+    android:id="@+id/nameEditText"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content" />
+```
+
+#### 3. Imagen decorativa
+```xml
+<ImageView
+    android:id="@+id/albumCoverImageView"
+    android:layout_width="100dp"
+    android:layout_height="100dp"
+    android:contentDescription="@null"
+    android:importantForAccessibility="no" />
+```
+
+#### 4. Botón de imagen interactivo
+```xml
+<ImageButton
+    android:id="@+id/editButton"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:src="@android:drawable/ic_menu_edit"
+    android:contentDescription="Editar álbum" />
+```
+
+#### 5. Ejemplo de prueba de accesibilidad (Espresso)
+```kotlin
+@Test
+fun testSearchBarAccessibility() {
+    checkEditTextAccessibility(R.id.searchEditText, "Busca Álbumes")
+}
+```
+
+Siguiendo estas prácticas, aseguramos que nuestra app sea accesible, inclusiva y brinde una mejor experiencia a todas las personas usuarias.
+
+---
+
+## 🗣️ Pruebas de Accesibilidad con TalkBack
+
+Nuestra aplicación está preparada para ser utilizada y verificada con **TalkBack**, el lector de pantalla integrado en Android. Esto garantiza que las personas con discapacidad visual, o cualquier usuario en un contexto desafiante, puedan navegar y comprender la interfaz de manera efectiva.
+
+### ¿Por qué nuestra app es compatible con TalkBack?
+- Todos los elementos interactivos tienen descripciones de contenido (`contentDescription`) claras y útiles.
+- Los campos de texto tienen `hint` o están correctamente etiquetados con `labelFor`.
+- Las imágenes decorativas no interrumpen la experiencia, ya que usan `contentDescription="@null"` y `importantForAccessibility="no"`.
+- Los botones y controles son grandes y fácilmente seleccionables.
+- No dependemos solo del color para transmitir información.
+- Los textos y mensajes son claros y directos.
+
+### Cómo probar la app con TalkBack
+
+1. **Activa TalkBack en tu dispositivo Android:**
+   - Ve a **Ajustes > Accesibilidad > TalkBack** y actívalo.
+   - O usa el acceso rápido: mantén presionados ambos botones de volumen durante 3 segundos (en la mayoría de dispositivos).
+
+2. **Navega por la app:**
+   - Usa gestos (deslizar, doble toque) para moverte entre los elementos.
+   - Escucha cómo TalkBack lee los textos, botones, imágenes y campos de entrada.
+
+3. **Verifica:**
+   - Que los nombres y descripciones sean claros y útiles.
+   - Que no haya elementos sin etiquetar o con nombres genéricos/confusos.
+   - Que puedas navegar y activar todos los controles sin ver la pantalla.
+
+De esta manera, aseguramos que la experiencia de usuario sea realmente inclusiva y usable para todas las personas, en cualquier contexto.
+
+---
+
+## ✅ Verificación con el Inspector de Accesibilidad de Android Studio
+
+Además de las pruebas manuales y automatizadas, nuestra aplicación ha sido verificada utilizando el **Inspector de Accesibilidad** de Android Studio. Esta herramienta permite identificar problemas de accesibilidad en tiempo real mientras se navega por la app en un emulador o dispositivo físico.
+
+### ¿Cómo realizamos la prueba?
+1. Ejecutamos la app en un emulador o dispositivo conectado desde Android Studio.
+2. Abrimos el **Layout Inspector** y activamos la pestaña de **Accesibilidad**.
+3. Navegamos por las diferentes pantallas y flujos principales de la app.
+4. El Inspector analiza automáticamente los elementos de la interfaz y reporta advertencias o errores relacionados con:
+   - Falta de descripciones de contenido (`contentDescription`)
+   - Contraste insuficiente
+   - Tamaño de los controles
+   - Etiquetas de campos de entrada
+   - Navegabilidad y foco
+
+### Resultados
+- **No se detectaron errores críticos de accesibilidad.**
+- Todos los elementos interactivos y gráficos relevantes tienen descripciones de contenido adecuadas.
+- Los campos de texto están correctamente etiquetados o tienen `hint`.
+- Los controles cumplen con los requisitos de tamaño y foco.
+- El contraste de color es suficiente para usuarios con visión reducida o daltonismo.
+
+![accesability_screen](https://github.com/user-attachments/assets/f8627c05-55e5-44c8-9e91-84e890eb47af)
+
+
+Esta verificación adicional garantiza que la app cumple con los estándares de accesibilidad recomendados por Google y refuerza nuestro compromiso con la inclusión digital.
+
+---
