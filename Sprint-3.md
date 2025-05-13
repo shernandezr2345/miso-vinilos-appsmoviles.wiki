@@ -1,6 +1,6 @@
 # **Retrospectiva**
 
-Retrospectiva iteración 1:
+Retrospectiva iteración 2:
 
 Link Miro: 
 
