@@ -33,3 +33,22 @@ Link Grabación:
 
 ### Análisis: 
 
+# **Diseño Arquitectónico del Sistema**
+### Diagramas: 
+* Diagramas de contexto
+
+
+* Diagramas de clases
+
+
+* Diagramas de paquetes 
+
+
+* Diagramas de componentes
+
+
+***
+
+# **Estrategia de Pruebas**
+
+* Documento de la Estrategias:  
