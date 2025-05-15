@@ -60,7 +60,8 @@ Link Grabación:
 | No funcional | Sistema | Exploratorias automatizadas  | Se utiliza Firebase Test Lab para identificar las acciones disponibles en la aplicación y garantizar que todos los flujos de navegación sean válidos y funcionen correctamente.  |
 | Funcional | Sistema | Pruebas manuales  | Se verifica la accesibilidad de la aplicación, asegurando que sea usable por personas con las diferentes discapacidades identificadas  |
 
-* Documento de la Estrategias:  
+* Documento de la Estrategias:   [1. Estrategia-app-vinilos-spritn3.pdf](https://github.com/user-attachments/files/20218685/1.Estrategia-app-vinilos-spritn3.pdf)
+
 
 
 ***
