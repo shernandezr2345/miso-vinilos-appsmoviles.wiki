@@ -98,9 +98,7 @@ Se ajusta el documento de estrategia de pruebas y se plantea:
 | No funcional | Sistema     | Perfilamiento    | Realizar pruebas puntuales de comportamiento de la app bajo condiciones de uso real (paso a background, múltiples apps abiertas, interacción tras reposo). Estas pruebas se ejecutaron antes de la semana 5 como insumo para ajustes de estabilidad. |
 | Funcionales  | Integración | Pruebas E2E      | Ejecutar pruebas automatizadas (E2E) en la interfaz gráfica para validar flujos completos sobre la app móvil en dispositivos Android (API 25, 27 y 35). En la semana 5 se realiza una ejecución inicial, con ajustes de scripts, y en la semana 6 se ejecutan de forma masiva. |
 | Funcionales  | Sistema     | Pruebas manuales | Realizar pruebas manuales de regresión y exploración guiadas por el inventario de pruebas. Estas se inician en la PM8 del sprint, continúan en la semana 5 y se refuerzan con pruebas de regresión en la semana 6 . |
-| No funcional | Unidad | Análisis estático  | Se ejecuta el análisis con Lint en Android Studio para corregir errores de estilo y asegurar el cumplimiento de las buenas prácticas de programación en Kotlin.  |
-| No funcional | Sistema | Exploratorias automatizadas  | Se utiliza Firebase Test Lab para identificar las acciones disponibles en la aplicación y garantizar que todos los flujos de navegación sean válidos y funcionen correctamente.  |
-| Funcional | Sistema | Pruebas manuales  | Se verifica la accesibilidad de la aplicación, asegurando que sea usable por personas con las diferentes discapacidades identificadas  |
+
 
 > > > [1. Estrategia-app-vinilos-Sprint-2.pdf](https://github.com/user-attachments/files/20031280/1.Estrategia-app-vinilos-Sprint-2.pdf)
 
