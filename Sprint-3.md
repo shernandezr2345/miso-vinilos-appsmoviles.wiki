@@ -59,6 +59,7 @@ Link Grabación:
 | No funcional | Unidad | Análisis estático  | Se ejecuta el análisis con Lint en Android Studio para corregir errores de estilo y asegurar el cumplimiento de las buenas prácticas de programación en Kotlin.  |
 | No funcional | Sistema | Exploratorias automatizadas  | Se utiliza Firebase Test Lab para identificar las acciones disponibles en la aplicación y garantizar que todos los flujos de navegación sean válidos y funcionen correctamente.  |
 | Funcional | Sistema | Pruebas manuales  | Se verifica la accesibilidad de la aplicación, asegurando que sea usable por personas con las diferentes discapacidades identificadas  |
+
 * Documento de la Estrategias:  
 
 
