@@ -14,31 +14,6 @@ Link Grabación:  [Link Video](https://drive.google.com/file/d/1_tmwZ85pGwPhy0t2
 ### Semana 7:   [Link video](https://drive.google.com/file/d/1xDz-f0pbGMCzx79RZd_MDSLKwFvAwDWu/view?usp=sharing)
 # **Burndown chart del sprint 2**
 
-### Grafica: 
-
-![image](![image](https://github.com/user-attachments/assets/7a67419c-101e-481e-ae16-e8fe1c4239f9))
-
-### Análisis: 
-
-(Sprint 1: Abr 13 - Abr 27)
-Inicio lento: No se cerraron tareas entre el 13 y el 21 de abril.
-
-Nuevas tareas: 
-Se agregaron tareas el 22, 24 y 25 de abril (de 19 a 24 tareas en total).
-
-Trabajo efectivo: 
-El avance real comenzó el 22 de abril, cerrando 9 tareas hasta el 26.
-
-Avance total: ~37% completado al final del periodo.
-
-Riesgos:
-Alto riesgo de no cumplir objetivos del sprint.
-Cambios de alcance durante el sprint afectaron la planificación.
-
-Recomendaciones:
-Iniciar ejecución desde el día 1 del sprint.
-Evitar agregar tareas sin renegociar el alcance.
-Mejorar estimación y seguimiento diario.
 ### Semana 8: 
 
 ***
