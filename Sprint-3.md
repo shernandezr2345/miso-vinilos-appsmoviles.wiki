@@ -5,7 +5,7 @@ Retrospectiva iteración 2:
 Link Miro:   [Retrospectiva Iteracion II.pdf](https://github.com/user-attachments/files/20276029/Retrospectiva.Iteracion.II.pdf)
 
 
-Link Grabación:  
+Link Grabación:  [Link Video](https://drive.google.com/file/d/1_tmwZ85pGwPhy0t2Nv62YGkgxQ7enj2z/view?usp=sharing)
 
 ***
 
