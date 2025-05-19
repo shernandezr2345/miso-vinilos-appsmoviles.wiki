@@ -11,8 +11,7 @@ Link Grabación:  [Link Video](https://drive.google.com/file/d/1_tmwZ85pGwPhy0t2
 
 # **Evidencia Reuniones**
 
-### Semana 7:   [Link video](https://drive.google.com/file/d/1xDz-f0pbGMCzx79RZd_MDSLKwFvAwDWu/view?usp=sharing)
-# **Burndown chart del sprint 2**
+### Semana 7:   [Link video](https://drive.google.com/file/d/1xDz-f0pbGMCzx79RZd_MDSLKwFvAwDWu/view?usp=sharing)3
 
 ### Semana 8: 
 
