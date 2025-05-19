@@ -12,7 +12,33 @@ Link Grabación:
 # **Evidencia Reuniones**
 
 ### Semana 7:   [Link video](https://drive.google.com/file/d/1xDz-f0pbGMCzx79RZd_MDSLKwFvAwDWu/view?usp=sharing)
+# **Burndown chart del sprint 2**
 
+### Grafica: 
+
+![image](![image](https://github.com/user-attachments/assets/7a67419c-101e-481e-ae16-e8fe1c4239f9))
+
+### Análisis: 
+
+(Sprint 1: Abr 13 - Abr 27)
+Inicio lento: No se cerraron tareas entre el 13 y el 21 de abril.
+
+Nuevas tareas: 
+Se agregaron tareas el 22, 24 y 25 de abril (de 19 a 24 tareas en total).
+
+Trabajo efectivo: 
+El avance real comenzó el 22 de abril, cerrando 9 tareas hasta el 26.
+
+Avance total: ~37% completado al final del periodo.
+
+Riesgos:
+Alto riesgo de no cumplir objetivos del sprint.
+Cambios de alcance durante el sprint afectaron la planificación.
+
+Recomendaciones:
+Iniciar ejecución desde el día 1 del sprint.
+Evitar agregar tareas sin renegociar el alcance.
+Mejorar estimación y seguimiento diario.
 ### Semana 8: 
 
 ***
@@ -30,8 +56,39 @@ Link Grabación:
 # **Burndown chart del sprint 2**
 
 ### Grafica: 
+![image](https://github.com/user-attachments/assets/eabf06ec-4f37-418b-bfe9-a803da29a2d8)
 
 ### Análisis: 
+
+Sprint 2: Abr 27 – May 11
+
+Inicio moderado:
+Se comenzó con 17 tareas el 27 de abril y se completaron 6 en los primeros dos días.
+
+Nuevas tareas:
+Se agregaron tareas de forma significativa entre el 30 de abril y el 1 de mayo, pasando de ~20 a 36 tareas (cambio fuerte en el alcance del sprint).
+
+Trabajo efectivo:
+Entre el 6 y el 10 de mayo se cerraron varias tareas. El avance fue notable en esa última semana.
+
+Avance total:
+Cierre de aproximadamente 26 tareas de unas 38 (~68% completado).
+
+Riesgos:
+
+Se agregaron muchas tareas después de iniciado el sprint, lo que alteró el plan original.
+
+La primera semana tuvo muy poco avance, lo cual concentró el trabajo en los últimos días.
+
+Recomendaciones:
+
+Estabilizar el backlog antes del inicio del sprint.
+
+Evitar aumentos bruscos de alcance después del día 2.
+
+Reforzar la ejecución desde la primera semana para distribuir mejor el esfuerzo.
+
+Asegurar que cada historia esté bien definida y estimada antes del sprint.
 
 # **Diseño Arquitectónico del Sistema**
 ### Diagramas: 
