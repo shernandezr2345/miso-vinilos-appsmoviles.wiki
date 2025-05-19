@@ -2,7 +2,7 @@
 
 Retrospectiva iteración 2:
 
-Link Miro: 
+Link Miro:   [Retrospectiva Iteracion II.pdf](https://github.com/user-attachments/files/20276029/Retrospectiva.Iteracion.II.pdf)
 
 
 Link Grabación:  
@@ -36,15 +36,18 @@ Link Grabación:
 # **Diseño Arquitectónico del Sistema**
 ### Diagramas: 
 * Diagramas de contexto
-
+![image](https://github.com/user-attachments/assets/025a9ff6-a2e5-4144-a7aa-83b5698002f3)
 
 * Diagramas de clases
-
+![image](https://github.com/user-attachments/assets/4e2376c7-72c1-4f16-8aca-1827e795242d)
 
 * Diagramas de paquetes 
 
+![image](https://github.com/user-attachments/assets/e7b7e6ad-2e06-42bd-b7ba-6884983586ed)
 
 * Diagramas de componentes
+
+![Diagrama App Vinilos-Página-3](https://github.com/user-attachments/assets/cd961978-6461-4b6e-bcfc-eb8951dd498c)
 
 
 ***
