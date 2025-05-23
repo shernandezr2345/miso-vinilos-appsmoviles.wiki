@@ -107,6 +107,8 @@ Asegurar que cada historia esté bien definida y estimada antes del sprint.
 
 
 > > E2E
+__
+
 > > Pruebas de reconocimiento 
 
 Las pruebas de reconocimiento son esenciales en el desarrollo de aplicaciones móviles, ya que permiten evaluar el comportamiento de la aplicación ante situaciones aleatorias y no planificadas. Herramientas como Monkey de Android y Firebase Test Lab Robo generan eventos aleatorios que simulan la interacción del usuario, lo que ayuda a detectar fallos y comportamientos inesperados. Este tipo de pruebas contribuye significativamente a garantizar la robustez y estabilidad de la aplicación, mejorando la experiencia del usuario al asegurar su correcto funcionamiento en una amplia variedad de escenarios.
