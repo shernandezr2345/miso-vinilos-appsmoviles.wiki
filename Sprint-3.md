@@ -13,7 +13,7 @@ Link Grabación:  [Link Video](https://drive.google.com/file/d/1_tmwZ85pGwPhy0t2
 
 ### Semana 7:   [Link video](https://drive.google.com/file/d/1xDz-f0pbGMCzx79RZd_MDSLKwFvAwDWu/view?usp=sharing)
 
-### Semana 8: 
+### Semana 8: [Link video](https://drive.google.com/file/d/150v7spGXkWqA-Hw5gc0-Rpb7vR5cYXpP/view?usp=sharing)
 
 ***
 
