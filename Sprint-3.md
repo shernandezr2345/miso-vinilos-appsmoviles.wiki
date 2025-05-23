@@ -328,8 +328,11 @@ Esta verificación adicional garantiza que la app cumple con los estándares de 
 # **APK de la app**
 * Link de descarga:  
 
+[app final.zip](https://github.com/user-attachments/files/20415450/app.final.zip)
 
 * Video de la app ejecutándose:
+
+https://github.com/user-attachments/assets/978ec3bb-66ab-4846-b340-7129e09f4f9f
 
 
 
