@@ -324,3 +324,13 @@ Además de las pruebas manuales y automatizadas, nuestra aplicación ha sido ver
 Esta verificación adicional garantiza que la app cumple con los estándares de accesibilidad recomendados por Google y refuerza nuestro compromiso con la inclusión digital.
 
 ---
+
+# **APK de la app**
+* Link de descarga:  
+
+
+* Video de la app ejecutándose:
+
+
+
+
