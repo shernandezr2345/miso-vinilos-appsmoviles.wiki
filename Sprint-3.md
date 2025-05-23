@@ -97,13 +97,9 @@ Asegurar que cada historia esté bien definida y estimada antes del sprint.
 * Documento de la Estrategias:   [1. Estrategia-app-vinilos-spritn3.pdf](https://github.com/user-attachments/files/20218685/1.Estrategia-app-vinilos-spritn3.pdf)
 
 
-> > Manuales
+> > ## 🗣️ Pruebas de Manuales 
 
 [Inventario de pruebas manuales](https://uniandes-my.sharepoint.com/:x:/g/personal/s_hernandezr2345_uniandes_edu_co/EU-vXz8qBCtAiK-Lbsu5zQwBIEB4J9zkZT12y0KYlcLF3w?e=JdEaga)
-
-> > > Bugs encontrados en las pruebas manuales y documentados como Issue:
-
-![image](https://github.com/user-attachments/assets/09ce968f-0e04-439e-a241-0a6468e41868)
 
 
 > > E2E
