@@ -97,6 +97,31 @@ Asegurar que cada historia esté bien definida y estimada antes del sprint.
 * Documento de la Estrategias:   [1. Estrategia-app-vinilos-spritn3.pdf](https://github.com/user-attachments/files/20218685/1.Estrategia-app-vinilos-spritn3.pdf)
 
 
+> > Manuales
+
+[Inventario de pruebas manuales](https://uniandes-my.sharepoint.com/:x:/g/personal/s_hernandezr2345_uniandes_edu_co/EU-vXz8qBCtAiK-Lbsu5zQwBIEB4J9zkZT12y0KYlcLF3w?e=JdEaga)
+
+> > > Bugs encontrados en las pruebas manuales y documentados como Issue:
+
+![image](https://github.com/user-attachments/assets/09ce968f-0e04-439e-a241-0a6468e41868)
+
+
+> > E2E
+> > Pruebas de reconocimiento 
+
+Las pruebas de reconocimiento son esenciales en el desarrollo de aplicaciones móviles, ya que permiten evaluar el comportamiento de la aplicación ante situaciones aleatorias y no planificadas. Herramientas como Monkey de Android y Firebase Test Lab Robo generan eventos aleatorios que simulan la interacción del usuario, lo que ayuda a detectar fallos y comportamientos inesperados. Este tipo de pruebas contribuye significativamente a garantizar la robustez y estabilidad de la aplicación, mejorando la experiencia del usuario al asegurar su correcto funcionamiento en una amplia variedad de escenarios.
+
+Pruebas aleatorias con Monkey y ADB
+A continuación, se presenta un video demostrativo de una sesión de pruebas de reconocimiento utilizando la herramienta Monkey, junto con el log de ejecución correspondiente. Este material evidencia cómo se inyectan eventos aleatorios en la aplicación y cómo esta responde ante ellos, ofreciendo una visión clara de su rendimiento y comportamiento bajo condiciones impredecibles.
+
+
+https://github.com/user-attachments/assets/e5f90b71-3624-4173-be4d-8ba8c0b9e16d
+
+
+
+> > Firebase TestLab Robo
+
+
 
 ***
 ## 🦾 Buenas Prácticas de Accesibilidad
