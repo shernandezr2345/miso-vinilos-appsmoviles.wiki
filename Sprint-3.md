@@ -129,6 +129,16 @@ https://github.com/user-attachments/assets/1030fcd0-d0c7-40d3-b2a2-f87599400fd6
 
 [Grafico de rastreo](https://ff567a491ece46ec1560cc802648f15423c228a55e11372e38f080b-apidata.googleusercontent.com/download/storage/v1/b/test-lab-jziw0n1mmt2xa-w3a354tsiqqsu/o/web-build_20250523_gpxo%2Fredfin-30-en_US-portrait%2Fartifacts%2Foutput%2Fsitemap.png?jk=AVJhS7t5rlHIjP_huhzXoXOQlocHHcPrzwI20BThsXGUU670DH0p2-wTRjLhQoQwjNgnd7LYr8s9GrscGUTOqbkhuftza0133UcfBT0hjo89f-fYpFoidVu46NJda1h5KTyTYaqo4mdBcabX5AR2yCBiA3BWFsOQbr-r7IfuQPe5g2NNpFzPfD_WakcZPX7_ihAWwju6N4UTrfofEvCoXd-Mz0a5EidBXDm1R0RnyR3e70HZonTzYU35SzQOuvjAd0yfOyFuumMnZ9xhIx8n_oJx0dif11A_KX-E9WAAw7Z94OGxsPp_WgljU-GoXueOusFWLnGQB_x63PbnOwhUeAEzifV_koOziAkQgepQjFH49AfZ_vU83EFrC6rjnvlcf0wh4IIKYmoFS1c1X-kkPwvbewmk_oNEbDO9Pzv0lAACoWrNpPF3k7m1_PAGLGsLat1i7PW33DErI-iM8AqLgT73N3yKB0vk_GgjVhkzB4_mY2Q3zujTaTzq0m-rNdvkuEVX1gvtpgjAxdqFBI3Msc1i0NGLsOpriSfdxu9xtYHDQcH2WC13_sG5JKeW_VJU4RUh4ctHYvkqFTePOFoUnBDtIky4B0RPi5rnRM71uoREayz3oPsmDfLjyjtj0e9tSH32stG-3ojiLrwlR-LqkZt9oDSoCU60RFZYbu9NGzVVQ3J7zIRvWNfehC1ko6rKc-1ByCb1n3p1P9SJC8TV4NH6lwffGu88xWwianIGX07v94oA75KSyTxAoNv4wev7T2dt_wBNpPqPgPUgEKvw44HmjG3uiBT-bQF-LYWErPVeab5blyjLDcXnaXtDr0LFxoUnlvTcXNFwpMNgz_9zNZGZGm1DJjCtdG-bTuBnL3plv7czOXdyT9z6ZG4U75qRqxaNS-l_u3EHAtZtWMV48K3RHL8Bgpl5F3UMlSExoe8Ja8IZGUJ3-38J6v2X0nF0Yr0zDK_5ZO51ML2LXD7vBo2plusvARHDJnFIGWJLMH8VpM9RbHKhF1o2BQyXimgPK_GqNU02Wxq2zbAoYYeCMN0Um5WHDz9LXWTPEd3GGesHk2-ETPO0pieJvbkPZVtums3XgT5TLRgrX56ffs1pTeeIfBHhjWVd2hb69rcNmNgOmacKrCwAZYyzNzyHylh7AGYojbARm6fU3X-txAjKDTqfpq9KKhuWettC7ZmNCW669pqdFQv7jMKPttRlAWPGLvJdg3Brdp2QqgvuKkxXZqtrMkeLR_R25WUVU2p36YdvDD0sexn9cNoEvZ-Xzk2cS5b__JwfgMLMyEroppAdv0hb50poiH-T-ssZcsuXTzZU&isca=1)
 
+# **Microoptimizaciones**
+
+Al agregar @Serializable a Album, PerformerPrizes, y otras clases anidadas, el compilador puede generar código especializado para la serialización y deserialización.
+
+Esto permite aprovechar las capacidades de kotlinx.serialization, que es más rápida y ligera que otras alternativas como Gson o Moshi.  Beneficio: Reducción en los tiempos de parseo JSON Objeto, menor uso de memoria y CPU, especialmente en dispositivos móviles con recursos limitados.
+
+![image](https://github.com/user-attachments/assets/dbb0e8e5-2fb0-499f-b3f7-d48df3696168)
+![image](https://github.com/user-attachments/assets/390826f5-c17b-4aa1-ac2a-7b80bd72263c)
+![image](https://github.com/user-attachments/assets/4e6a9742-f39c-4ced-b14d-0ad006686b4e)
+
 
 
 ***
