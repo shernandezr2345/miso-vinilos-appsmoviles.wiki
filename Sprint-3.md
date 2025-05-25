@@ -141,6 +141,48 @@ Esto permite aprovechar las capacidades de kotlinx.serialization, que es más r�
 
 
 
+## Buenas prácticas para evitar ANRs (Application Not Responding)
+
+Para garantizar una experiencia fluida y evitar bloqueos de la aplicación (ANRs), se han implementado las siguientes buenas prácticas en el desarrollo de la app:
+
+- **Operaciones pesadas fuera del hilo principal (UI thread):**
+  - Todas las operaciones de red y acceso a base de datos se realizan utilizando corutinas, evitando así bloquear la interfaz de usuario.
+  - **Ejemplo:**
+    ```kotlin
+    viewModelScope.launch {
+        val albums = albumRepository.getAllAlbums()
+        _albums.value = albums
+    }
+    ```
+  - **Archivo:** `app/src/main/java/com/uniandes/vinilos/ui/viewmodel/AlbumViewModel.kt`
+
+- **Carga asíncrona de imágenes:**
+  - Se utiliza Glide para cargar imágenes de manera eficiente y asíncrona, evitando bloqueos en la UI.
+  - **Ejemplo:**
+    ```kotlin
+    Glide.with(context)
+        .load(album.cover)
+        .placeholder(R.drawable.placeholder)
+        .into(binding.albumCoverImageView)
+    ```
+  - **Archivo:** `app/src/main/java/com/uniandes/vinilos/ui/adapters/AlbumAdapter.kt`
+
+- **Uso de LiveData y ViewModel:**
+  - Los datos observados por la UI se gestionan de forma reactiva, evitando operaciones innecesarias y bloqueos en el hilo principal.
+  - **Ejemplo:**
+    ```kotlin
+    val albums: LiveData<List<Album>> = _albums
+    ```
+  - **Archivo:** `app/src/main/java/com/uniandes/vinilos/ui/viewmodel/AlbumViewModel.kt`
+
+- **Evitar bucles o cálculos intensivos en la UI:**
+  - Todas las operaciones de procesamiento intensivo se delegan a corutinas o hilos secundarios.
+
+- **Manejo adecuado del ciclo de vida:**
+  - Se utilizan ViewModel y LiveData para asegurar que las operaciones se cancelen o pausen cuando la UI no está visible, evitando bloqueos innecesarios.
+
+Estas prácticas aseguran que la aplicación sea responsiva y que no se presenten ANRs durante su uso normal.
+
 ***
 ## 🦾 Buenas Prácticas de Accesibilidad
 
