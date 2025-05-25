@@ -103,6 +103,29 @@ Asegurar que cada historia esté bien definida y estimada antes del sprint.
 
 
 > > E2E
+
+Las pruebas automatizadas E2E de la clase AlbumListFragmentTest se ejecutaron con éxito, completando 9 de 9 pruebas en un tiempo total de 3 minutos y 9 segundos. Todas las pruebas individuales pasaron correctamente en los tres dispositivos emulados: Pixel_5_API_36, Pixel_API_25, y Pixel_2_API_27, lo que indica una correcta compatibilidad y estabilidad de la funcionalidad probada en diferentes configuraciones.
+
+![image](https://github.com/user-attachments/assets/33aa5c55-0243-441c-9033-2cd978eeeadf)
+
+Para la clase ArtistListFragmentTest, validando la correcta visualización de los elementos de interfaz, la interacción con los ítems de la lista de artistas y la visualización de la lista de álbumes asociada. Todas las pruebas se ejecutaron exitosamente en tres dispositivos emulados (Pixel, Pixel 5 y Pixel 2 con API 27), garantizando compatibilidad y funcionamiento adecuado en diferentes configuraciones.
+
+![image](https://github.com/user-attachments/assets/544ef2d7-523e-4065-9c98-d8d8bc29d85e)
+
+
+Para la clase ArtistDetailFragmentTest, verificando la visualización de la información básica del artista, la lista de premios y presentaciones, el estado de carga y la lista de álbumes relacionados. Todas las pruebas se completaron exitosamente en los dispositivos emulados Pixel, Pixel 5 y Pixel 2 con API 27, garantizando la correcta funcionalidad y compatibilidad del fragmento en diferentes entornos.
+
+![image](https://github.com/user-attachments/assets/bcb2629e-7713-4dd5-8356-2a7e9d2ea08f)
+
+Para la clase CollectorsFragmentTest, validando correctamente la visualización de la lista de coleccionistas y los elementos de la interfaz de usuario del fragmento. Las pruebas se ejecutaron satisfactoriamente en los dispositivos emulados Pixel, Pixel 5 y Pixel 2 con API 27, asegurando la compatibilidad y el funcionamiento adecuado de la funcionalidad en distintos entornos de ejecución.
+
+![image](https://github.com/user-attachments/assets/7a790fbf-fb66-4f14-bc7b-741b7f860334)
+
+Para la clase AlbumDetailFragmentTest, donde solo 7 de 12 pruebas fueron exitosas. Las pruebas que fallaron están relacionadas con la visualización de la lista de pistas (testAlbumDetailFragment_TracksList) y la lista de intérpretes (testAlbumDetailFragment_PerformersList), presentando fallos en la mayoría de los dispositivos emulados (Pixel, Pixel 5 y Pixel 2 con API 27). Esto indica posibles problemas en la carga o visualización de estos elementos en el fragmento, afectando la experiencia del usuario en diferentes dispositivos. Se generaron issur para documentar el error y solucionar. 
+
+![image](https://github.com/user-attachments/assets/565f2f42-cb6d-4f68-97c8-94200d96e369)
+
+
 __
 
 > > Pruebas de reconocimiento 
